@@ -1,7 +1,7 @@
 # Events:
 GET '/events'
 * JSON/Variables: None
-* Functionality/Return: Object containing a maximum of 200 public events sorted by event date 
+* Functionality/Return: Object containing a maximum of 200 public events sorted by event date  
 GET '/events/user/:id'
 * JSON/Variables: Desired user ID URL parameter
 * Functionality/Return: Public events where that user is the host, sorted by event date, and limited to 200
