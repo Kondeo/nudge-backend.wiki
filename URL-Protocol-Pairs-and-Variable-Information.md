@@ -51,6 +51,6 @@ POST '/events/rsvp/hosted'
 * JSON/Variables: session_token.
 * Functionality/Return: Gets all events with requested/invited/confirmed RSVP statuses for the current user. Will return data in the format: {current:{EVENTDATA},sent:{EVENTDATA},invited:{EVENTDATA}}. Whereas current contains confirmed events, sent contains events where the user has sent an unconfirmed request, and invited contains events where a host has invited the user.
 
-$app->post('/events/rsvp', 'getRSVPs');
+POST '/events/rsvp'
 * JSON/Variables: session_token, event_id.
 * Functionality/Return: Returns attendees that have requested/invited/confirmed RSVPs
